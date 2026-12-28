@@ -26,7 +26,7 @@ Category and tags are set on the settings page, not when you first create a type
 Use tags for things that cut across categories, such as `finance` or `quarterly`. In **Settings**, type in **Tags (optional)** and press Enter or comma. Pasting `a, b, c` adds three tags.
 
 - Tags are lowercase and hyphenated: "Q1 Report" becomes `q1-report`. Duplicates are dropped.
-- A type can have up to **20** tags, each up to **40** characters. The tag field refuses a 21st tag or one over 40 characters and says why, and the category field stops at 60 characters. Only the API and MCP return a `400` error for values over the limits.
+- A type can have up to **20** tags, each up to **40** characters. The tag field refuses a 21st tag or one over 40 characters and says why, and the category field stops at 60 characters. Values over the limits are rejected only when sent another way: the API returns a `400` error and the MCP tools return a tool error.
 
 ## Find document types
 
